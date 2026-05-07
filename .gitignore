@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+*.pt
+*.pth
+*.npy
+*.npz
+
+# MacOS
+.DS_Store
+
+# Environments
+venv/
+.venv/
+env/
+.env
+
+# VS Code / IDEs
+.vscode/
+.idea/
